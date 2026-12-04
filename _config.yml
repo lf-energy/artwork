@@ -55,4 +55,4 @@ readme_index:
   with_frontmatter: true
 plugins:
   - jekyll-remote-theme
-remote_theme: linuxfoundation/artwork-template
+theme: artwork-template
