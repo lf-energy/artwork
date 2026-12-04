@@ -9,21 +9,12 @@ github_repo: https://github.com/lf-energy/artwork
 header_image: assets/img/lfe_top_bg.png
 theme_color_1: 3a56e9
 theme_color_2: 008f65
-favicon: assets/img/favicon.png
-trademark_text: Use of any trademark or logo is subject to the trademark policy available at <a href="https://www.linuxfoundation.org/trademark-usage">https://www.linuxfoundation.org/trademark-usage</a> with the key excepts available at <a href="LICENSE.md">LICENSE.md</a>. Questions? Please email <a href="mailto:support@lfenergy.org">support@lfenergy.org</a>. 
 logo_categories:
   - Projects
   - Working Groups
   - SIGs
-  - Other Logos
+  - Other Artwork
 ga_tracking_id: 361402579
-
-exclude:
-  - vendor
-  - node_modules
-  - Gemfile
-  - Gemfile.lock
-  - lfess-artwork
 
 defaults:
   - scope:
@@ -31,15 +22,9 @@ defaults:
       type: "pages"    # usually "pages"
     values:
       layout: "logos"
-      level: "Other Logos"
+      level: "Other Artwork"
   - scope:
       path: "projects"     # directory (relative to site root)
-      type: "pages"    # usually "pages"
-    values:
-      layout: "logos"
-      level: "Projects"
-  - scope:
-      path: "sigs"     # directory (relative to site root)
       type: "pages"    # usually "pages"
     values:
       layout: "logos"
@@ -50,6 +35,12 @@ defaults:
     values:
       layout: "logos"
       level: "Working Groups"
+  - scope:
+      path: "sigs"     # directory (relative to site root)
+      type: "pages"    # usually "pages"
+    values:
+      layout: "logos"
+      level: "Projects"
 
 # don't touch ;-)
 readme_index:
