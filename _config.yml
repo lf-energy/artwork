@@ -51,8 +51,13 @@ defaults:
       layout: "logos"
       level: "Working Groups"
 
+# don't touch ;-)
 readme_index:
   with_frontmatter: true
-plugins:
-  - jekyll-remote-theme
 theme: artwork-template
+exclude:
+  - vendor
+  - node_modules
+  - Gemfile
+  - Gemfile.lock
+  - lfess-artwork
