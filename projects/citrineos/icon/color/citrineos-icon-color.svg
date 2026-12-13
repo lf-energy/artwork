@@ -37,14 +37,14 @@
 			<polygon class="st0" points="66.6,74.5 26.3,82.5 0,87.8 0,21.2 			"/>
 			<polygon class="st1" points="66.6,74.5 40.2,0 0,21.2 			"/>
 			<polygon class="st2" points="66.6,74.5 40,111.5 27,82.4 			"/>
-			
+
 				<linearGradient id="SVGID_00000049936517360809710790000003264569250008446386_" gradientUnits="userSpaceOnUse" x1="0" y1="55.7642" x2="40.225" y2="55.7642">
 				<stop  offset="0.1723" style="stop-color:#FBF8CD"/>
 				<stop  offset="0.3223" style="stop-color:#FAF6BA"/>
 				<stop  offset="0.709" style="stop-color:#F8F18C"/>
 				<stop  offset="0.8942" style="stop-color:#F7EF79"/>
 			</linearGradient>
-			<polygon style="opacity:0.4;fill:url(#SVGID_00000049936517360809710790000003264569250008446386_);" points="40.2,0 0,21.2 
+			<polygon style="opacity:0.4;fill:url(#SVGID_00000049936517360809710790000003264569250008446386_);" points="40.2,0 0,21.2
 				40,111.5 			"/>
 			<polygon class="st4" points="40,111.5 0,87.8 27.1,82.3 			"/>
 		</g>
